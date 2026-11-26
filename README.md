@@ -60,7 +60,7 @@ _Note: The frontend preview may use seeded or demo data. Features requiring the 
 **1. Clone the repository**
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/Mahek2905/CodeSync.git
 cd codesync
 ```
 
